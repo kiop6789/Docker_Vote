@@ -1,0 +1,10 @@
+commandes de configuration kubernetes:
+
+eval $(minikube docker-env)
+docker compose build
+kubectl apply -f k8s
+
+kubectl get pods
+kubectl get services
+
+minikube ip
